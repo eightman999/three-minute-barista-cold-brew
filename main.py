@@ -2,8 +2,9 @@ import os
 from pathlib import Path
 
 TEXT = (
-    "Cold brew: 50g coarse-ground coffee, 500g cold water, steep 14h, "
-    "filter, dilute 1:1. Secret: bloom the grounds 30s first for a sweeter cup."
+    "Cold brew: 60g coarse coffee + 600g cold water, jar, shake, steep 16h, "
+    "filter, dilute 1:1 with water over ice. Pro secret: rinse the filter "
+    "first to kill the paper taste."
 )
 
 
